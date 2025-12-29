@@ -1,0 +1,24 @@
+# Sensitive Kalshi Keys
+kalshi-key-2.key
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+api.log
+
+# Node
+node_modules/
+dashboard/dist/
+dashboard/node_modules/
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+.gemini/
+.agent/
